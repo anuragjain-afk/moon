@@ -1,0 +1,11 @@
+# Moon — Python Dependencies
+# Install with:  pip install -r requirements.txt
+
+google-genai        # Google Gemini API (new SDK)
+groq                # Groq API (free alternative)
+pyautogui           # Screenshots & automation
+SpeechRecognition   # Microphone → text (STT)
+pyttsx3             # Text → speech (TTS, offline)
+pyaudio             # Microphone access
+PyQt6               # Desktop GUI
+

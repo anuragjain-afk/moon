@@ -1,0 +1,16 @@
+# Pycache
+__pycache__/
+*.pyc
+
+# Local data (conversations & memory)
+data/memory.json
+data/history.json
+
+# IDE config
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
